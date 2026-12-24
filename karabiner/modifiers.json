@@ -162,6 +162,7 @@
                     "bundle_identifiers": [
                         "md.obsidian",
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.microsoft.VSCode",
                         "com.philandro.anydesk"
                     ],
@@ -189,6 +190,7 @@
                     "bundle_identifiers": [
                         "md.obsidian",
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.microsoft.VSCode",
                         "com.philandro.anydesk"
                     ],
@@ -208,6 +210,7 @@
                     "bundle_identifiers": [
                         "md.obsidian",
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.microsoft.VSCode",
                         "com.philandro.anydesk"
                     ],
@@ -228,6 +231,7 @@
                         "md.obsidian",
                         "com.microsoft.VSCode",
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.philandro.anydesk"
                     ],
                     "type": "frontmost_application_if"
@@ -247,6 +251,7 @@
                         "md.obsidian",
                         "com.microsoft.VSCode",
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.philandro.anydesk"
                     ],
                     "type": "frontmost_application_if"
@@ -264,6 +269,7 @@
                 {
                     "bundle_identifiers": [
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.philandro.anydesk"
                     ],
                     "type": "frontmost_application_if"
@@ -281,6 +287,7 @@
                 {
                     "bundle_identifiers": [
                         "com.mitchellh.ghostty",
+                        "com.superlogical.rex",
                         "com.philandro.anydesk"
                     ],
                     "type": "frontmost_application_if"

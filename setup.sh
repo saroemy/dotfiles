@@ -68,6 +68,7 @@ echo "============================================"
 
 crea_symlink "$DOTFILES/nvim" "$HOME/.config/nvim"
 crea_symlink "$DOTFILES/ghostty" "$HOME/.config/ghostty"
+crea_symlink "$DOTFILES/rex" "$HOME/.config/rex"
 # Solo il file, non la cartella: in ~/.config/tmux vivono anche i plugin
 crea_symlink "$DOTFILES/tmux.conf" "$HOME/.config/tmux/tmux.conf"
 crea_symlink "$DOTFILES/.vimrc" "$HOME/.vimrc"
