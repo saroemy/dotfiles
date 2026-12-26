@@ -35,12 +35,6 @@ rex.bind("alt+down", "pane.resize", { amount = 3, direction = "down" })
 rex.bind("alt+left", "pane.resize", { amount = 3, direction = "left" })
 rex.bind("alt+right", "pane.resize", { amount = 3, direction = "right" })
 
--- Navigazione tra pannelli senza prefix (come vim-tmux-navigator)
-rex.bind("ctrl+h", "pane.focus", { direction = "left" })
-rex.bind("ctrl+j", "pane.focus", { direction = "down" })
-rex.bind("ctrl+k", "pane.focus", { direction = "up" })
-rex.bind("ctrl+l", "pane.focus", { direction = "right" })
-
 -- Schede (finestre tmux): chiudi e scorri con n/p; sessioni con ( ). Tastiera Italian - Pro: ( = shift+8, ) = shift+9
 rex.bind("ctrl+a>x", "client.tab.close")
 rex.bind("ctrl+a>n", "client.tab.next")

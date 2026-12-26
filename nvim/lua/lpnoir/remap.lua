@@ -4,11 +4,6 @@ vim.g.maplocalleader = ' '
 -- Use jk for exit from insert mode
 -- vim.keymap.set('i', 'jk', '<Esc>', { noremap = true, desc = 'Exit from insert mode' })
 
--- Move to end of line in insert mode
-vim.keymap.set('i', '<C-e>', '<C-o>$', { desc = 'Move to end of line in insert mode' })
-vim.keymap.set('i', '<C-l>', '<Right>', { desc = 'Move right in insert mode' })
-vim.keymap.set('i', '<C-h>', '<Left>', { desc = 'Move left in insert mode' })
-
 -- Save changes
 vim.keymap.set({ 'n', 'i' }, '<C-s>', '<Esc><cmd>silent! w<CR>', { desc = '[S]ave file' })
 

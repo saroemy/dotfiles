@@ -1,5 +1,5 @@
 {
-    "description": "Modificatori: Caps Lock (solo→Esc, +Ctrl/Cmd→Caps Lock vero) + Caps Lock+H/L cambio desktop, +J Backspace, +Y/U/I/O frecce + Command↔Control e Fn/Option nelle app dev",
+    "description": "Modificatori: Caps Lock (solo→Esc, +Ctrl/Cmd→Caps Lock vero) + Caps Lock+H/L cambio desktop, +J Backspace, +Y/U/I/O e +A/S/W/D frecce + Command↔Control e Fn/Option nelle app dev",
     "manipulators": [
         {
             "conditions": [
@@ -54,6 +54,66 @@
                 "modifiers": { "optional": ["any"] }
             },
             "to": [{ "key_code": "delete_or_backspace" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "name": "caps_lock_held",
+                    "type": "variable_if",
+                    "value": 1
+                }
+            ],
+            "from": {
+                "key_code": "a",
+                "modifiers": { "optional": ["any"] }
+            },
+            "to": [{ "key_code": "left_arrow" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "name": "caps_lock_held",
+                    "type": "variable_if",
+                    "value": 1
+                }
+            ],
+            "from": {
+                "key_code": "s",
+                "modifiers": { "optional": ["any"] }
+            },
+            "to": [{ "key_code": "down_arrow" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "name": "caps_lock_held",
+                    "type": "variable_if",
+                    "value": 1
+                }
+            ],
+            "from": {
+                "key_code": "w",
+                "modifiers": { "optional": ["any"] }
+            },
+            "to": [{ "key_code": "up_arrow" }],
+            "type": "basic"
+        },
+        {
+            "conditions": [
+                {
+                    "name": "caps_lock_held",
+                    "type": "variable_if",
+                    "value": 1
+                }
+            ],
+            "from": {
+                "key_code": "d",
+                "modifiers": { "optional": ["any"] }
+            },
+            "to": [{ "key_code": "right_arrow" }],
             "type": "basic"
         },
         {
@@ -164,7 +224,8 @@
                         "com.mitchellh.ghostty",
                         "com.superlogical.rex",
                         "com.microsoft.VSCode",
-                        "com.philandro.anydesk"
+                        "com.philandro.anydesk",
+                        "dev.zed.Zed"
                     ],
                     "type": "frontmost_application_if"
                 }
@@ -192,7 +253,8 @@
                         "com.mitchellh.ghostty",
                         "com.superlogical.rex",
                         "com.microsoft.VSCode",
-                        "com.philandro.anydesk"
+                        "com.philandro.anydesk",
+                        "dev.zed.Zed"
                     ],
                     "type": "frontmost_application_if"
                 }
@@ -212,7 +274,8 @@
                         "com.mitchellh.ghostty",
                         "com.superlogical.rex",
                         "com.microsoft.VSCode",
-                        "com.philandro.anydesk"
+                        "com.philandro.anydesk",
+                        "dev.zed.Zed"
                     ],
                     "type": "frontmost_application_if"
                 }
@@ -232,7 +295,8 @@
                         "com.microsoft.VSCode",
                         "com.mitchellh.ghostty",
                         "com.superlogical.rex",
-                        "com.philandro.anydesk"
+                        "com.philandro.anydesk",
+                        "dev.zed.Zed"
                     ],
                     "type": "frontmost_application_if"
                 }
@@ -252,7 +316,8 @@
                         "com.microsoft.VSCode",
                         "com.mitchellh.ghostty",
                         "com.superlogical.rex",
-                        "com.philandro.anydesk"
+                        "com.philandro.anydesk",
+                        "dev.zed.Zed"
                     ],
                     "type": "frontmost_application_if"
                 }
