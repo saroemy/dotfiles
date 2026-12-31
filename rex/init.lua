@@ -41,6 +41,11 @@ rex.bind("ctrl+a>l", "pane.focus", { direction = "right" })
 rex.bind("ctrl+a>s", "pane.split", { direction = "down" })
 rex.bind("ctrl+a>v", "pane.split", { direction = "right" })
 
+-- Dopo Ctrl+A, z ingrandisce il pannello o lo ripristina.
+-- Shift+X chiude solo il pannello attivo (x chiude l'intera scheda).
+rex.bind("ctrl+a>z", "pane.zoom")
+rex.bind("ctrl+a>shift+x", "pane.close")
+
 -- Alt + freccia ridimensiona il pannello senza prefisso.
 rex.bind("alt+up", "pane.resize", { amount = 3, direction = "up" })
 rex.bind("alt+down", "pane.resize", { amount = 3, direction = "down" })
